@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="cassa1/cassa1.vcxproj" Id="d978ac8c-5baa-443d-bd78-60d4ca43126c" />
+</Solution>
